@@ -178,12 +178,12 @@ module.exports = {
     },
   ],
   freelance: [
-    /*{
+    {
       title: 'Senior Frontend Developer',
       company: 'Esotiq',
       location: 'Warsaw, Poland',
-      dates: '01/2023-present',
-      duration: '10 months',
+      dates: '01/2023-12/2023',
+      duration: '12 months',
       description: 'Creating a shopping cart application for a smart store',
       responsibilities: [
         'A shopping basket for a stationary store in the React and the Electron',
@@ -197,7 +197,7 @@ module.exports = {
         'ReactQuery',
         'Electron',
       ],
-    },*/
+    },
     {
       title: 'Game developer',
       company: 'Side project',
